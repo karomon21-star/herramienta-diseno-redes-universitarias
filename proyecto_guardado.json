@@ -1,0 +1,104 @@
+{
+  "id": "project-1715265600000",
+  "name": "Conexión Universidad Compensar",
+  "description": "Proyecto de red con dos sedes: Teusaquillo y Campus",
+  "createdAt": 1715265600000,
+  "updatedAt": 1715265600000,
+  "sites": [
+    {
+      "id": "site-1715265601000",
+      "name": "Sede 1",
+      "location": "Teusaquillo",
+      "totalUsers": 500,
+      "buildings": [
+        {
+          "id": "building-1715265602000",
+          "name": "Edificio A",
+          "totalUsers": 300,
+          "floors": [
+            {
+              "id": "floor-1715265603000-1",
+              "name": "Piso 1",
+              "floorNumber": 1,
+              "area": 500,
+              "users": []
+            },
+            {
+              "id": "floor-1715265603000-2",
+              "name": "Piso 2",
+              "floorNumber": 2,
+              "area": 500,
+              "users": []
+            }
+          ]
+        },
+        {
+          "id": "building-1715265604000",
+          "name": "Edificio B",
+          "totalUsers": 200,
+          "floors": [
+            {
+              "id": "floor-1715265605000-1",
+              "name": "Piso 1",
+              "floorNumber": 1,
+              "area": 400,
+              "users": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-1715265606000",
+      "name": "Sede 2",
+      "location": "Campus",
+      "totalUsers": 2000,
+      "buildings": [
+        {
+          "id": "building-1715265607000",
+          "name": "Edificio C",
+          "totalUsers": 800,
+          "floors": [
+            {
+              "id": "floor-1715265608000-1",
+              "name": "Piso 1",
+              "floorNumber": 1,
+              "area": 600,
+              "users": []
+            },
+            {
+              "id": "floor-1715265608000-2",
+              "name": "Piso 2",
+              "floorNumber": 2,
+              "area": 600,
+              "users": []
+            }
+          ]
+        },
+        {
+          "id": "building-1715265609000",
+          "name": "Edificio D",
+          "totalUsers": 1200,
+          "floors": [
+            {
+              "id": "floor-1715265610000-1",
+              "name": "Piso 1",
+              "floorNumber": 1,
+              "area": 800,
+              "users": []
+            },
+            {
+              "id": "floor-1715265610000-2",
+              "name": "Piso 2",
+              "floorNumber": 2,
+              "area": 800,
+              "users": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "interSiteDistance": 6650.56,
+  "redundancyLevel": "standard"
+}
